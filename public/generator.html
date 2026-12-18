@@ -8,9 +8,11 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Studio Generator Perangkat Ajar | Bahan Ajar Bu Guru</title>
+  <title>Generator Soal SAS & Modul Ajar PAI SD, Coba Gratis | Bu Guru</title>
+  <meta name="description" content="Coba generator soal SAS dan modul ajar PAI SD Kelas 1–6. Isi data sekali, dapatkan draf dokumen. Versi lengkap tersedia di Lynk.id.">
+  <link rel="canonical" href="https://bahanajarbuguru.my.id/generator">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="/js/generator-engine.js"></script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -146,25 +148,19 @@
               Bahan Ajar Bu Guru
             </span>
             <span class="block text-xs text-slate-600 truncate">
-              Studio Generator Lokal
+              Generator Perangkat Ajar PAI SD
             </span>
           </div>
         </a>
       </div>
 
       <!-- Desktop Navigation -->
-      <nav aria-label="Navigasi Studio" class="hidden md:flex items-center gap-2">
+      <nav aria-label="Navigasi Generator" class="hidden md:flex items-center gap-2">
         <a href="/" class="px-3 py-2 rounded-lg text-xs font-semibold text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors">
           Beranda Portal
         </a>
-        <a href="/admin.html" class="px-3 py-2 rounded-lg text-xs font-semibold text-brand-900 bg-brand-50 hover:bg-brand-100 border border-brand-200 transition-colors">
-          Admin Konten Web
-        </a>
-        <a href="/posting_soal_sas.html" class="px-3 py-2 rounded-lg text-xs font-semibold text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition-colors">
-          Studio Posting SAS
-        </a>
 
-        <!-- Examples & Assets Popover -->
+        <!-- Examples Popover -->
         <div class="relative" id="studio-menu-wrapper">
           <button
             type="button"
@@ -174,7 +170,7 @@
             onclick="toggleStudioMenu()"
             class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-semibold text-slate-800 bg-slate-100 hover:bg-slate-200 border border-slate-300 transition-colors"
           >
-            <span>Contoh & Aset Studio</span>
+            <span>Contoh Dokumen</span>
             <svg class="w-3.5 h-3.5 text-slate-600 transition-transform" id="studio-menu-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
               <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
             </svg>
@@ -183,8 +179,8 @@
           <div
             id="studio-menu-popover"
             role="region"
-            aria-label="Daftar contoh dokumen dan studio"
-            class="hidden absolute right-0 mt-2 w-80 bg-white rounded-xl border border-slate-300 shadow-lg p-4 space-y-4 z-50"
+            aria-label="Daftar contoh dokumen"
+            class="hidden absolute right-0 mt-2 w-72 bg-white rounded-xl border border-slate-300 shadow-lg p-4 space-y-3 z-50"
           >
             <div>
               <p class="text-[11px] font-bold uppercase tracking-wider text-slate-600 mb-2">
@@ -204,29 +200,9 @@
             </div>
 
             <div class="border-t border-slate-200 pt-3">
-              <p class="text-[11px] font-bold uppercase tracking-wider text-slate-600 mb-2">
-                Alat Promosi & Media
-              </p>
-              <div class="grid grid-cols-2 gap-1.5 text-xs">
-                <a href="/flyer_9_16.html" class="px-2.5 py-2 rounded-lg font-medium text-slate-700 hover:bg-slate-100 transition-colors">Studio Flyer 9:16</a>
-                <a href="/panduan_posting_ig_tiktok.html" class="px-2.5 py-2 rounded-lg font-medium text-slate-700 hover:bg-slate-100 transition-colors">Panduan Carousel</a>
-                <a href="/lynkid_showcase.html" class="px-2.5 py-2 rounded-lg font-medium text-slate-700 hover:bg-slate-100 transition-colors">Aset Lynk.id</a>
-                <a href="/game-petualangan-islami.html" target="_blank" rel="noopener noreferrer" class="px-2.5 py-2 rounded-lg font-medium text-slate-700 hover:bg-slate-100 transition-colors">Game Islami</a>
-              </div>
-            </div>
-
-            <div class="border-t border-slate-200 pt-3">
-              <p class="text-[11px] font-bold uppercase tracking-wider text-slate-600 mb-2">
-                Flyer Soal SAS per Kelas
-              </p>
-              <div class="grid grid-cols-3 gap-1.5 text-xs">
-                <a href="/flyer_sas_kelas1.html" class="px-2 py-1.5 rounded-md border border-slate-300 text-center font-semibold text-slate-700 hover:bg-slate-100 transition-colors">Kelas 1</a>
-                <a href="/flyer_sas_kelas2.html" class="px-2 py-1.5 rounded-md border border-slate-300 text-center font-semibold text-slate-700 hover:bg-slate-100 transition-colors">Kelas 2</a>
-                <a href="/flyer_sas_kelas3.html" class="px-2 py-1.5 rounded-md border border-slate-300 text-center font-semibold text-slate-700 hover:bg-slate-100 transition-colors">Kelas 3</a>
-                <a href="/flyer_sas_kelas4.html" class="px-2 py-1.5 rounded-md border border-slate-300 text-center font-semibold text-slate-700 hover:bg-slate-100 transition-colors">Kelas 4</a>
-                <a href="/flyer_sas_kelas5.html" class="px-2 py-1.5 rounded-md border border-slate-300 text-center font-semibold text-slate-700 hover:bg-slate-100 transition-colors">Kelas 5</a>
-                <a href="/flyer_sas_kelas6.html" class="px-2 py-1.5 rounded-md border border-slate-300 text-center font-semibold text-slate-700 hover:bg-slate-100 transition-colors">Kelas 6</a>
-              </div>
+              <a href="/game-petualangan-islami.html" target="_blank" rel="noopener noreferrer" class="block px-3 py-2 rounded-lg text-xs font-medium text-slate-700 hover:bg-slate-100 transition-colors">
+                Game Kuis Petualangan Islami
+              </a>
             </div>
           </div>
         </div>
@@ -234,7 +210,7 @@
         <a
           href="https://lynk.id/bahanajarbuguru"
           target="_blank"
-          rel="noopener noreferrer"
+          rel="sponsored nofollow noopener"
           class="px-3.5 py-2 rounded-lg text-xs font-semibold bg-brand-800 hover:bg-brand-900 text-white transition-colors"
         >
           Toko Lynk.id
@@ -280,20 +256,11 @@
         </button>
       </div>
 
-      <div class="border-t border-slate-200 pt-3 grid grid-cols-2 gap-2 text-xs">
-        <a href="/admin.html" class="min-h-[44px] flex items-center justify-center px-3 rounded-lg bg-brand-50 border border-brand-200 font-bold text-brand-900 hover:bg-brand-100">
-          Admin Konten Web
+      <div class="border-t border-slate-200 pt-3 grid grid-cols-1 gap-2 text-xs">
+        <a href="/game-petualangan-islami.html" target="_blank" rel="noopener noreferrer" class="min-h-[44px] flex items-center justify-center px-3 rounded-lg border border-slate-300 font-semibold text-slate-800 hover:bg-slate-100">
+          Game Kuis Petualangan Islami
         </a>
-        <a href="/posting_soal_sas.html" class="min-h-[44px] flex items-center justify-center px-3 rounded-lg border border-slate-300 font-semibold text-slate-800 hover:bg-slate-100">
-          Studio Posting SAS
-        </a>
-        <a href="/flyer_9_16.html" class="min-h-[44px] flex items-center justify-center px-3 rounded-lg border border-slate-300 font-semibold text-slate-800 hover:bg-slate-100">
-          Studio Flyer 9:16
-        </a>
-        <a href="/panduan_posting_ig_tiktok.html" class="min-h-[44px] flex items-center justify-center px-3 rounded-lg border border-slate-300 font-semibold text-slate-800 hover:bg-slate-100">
-          Panduan Carousel
-        </a>
-        <a href="https://lynk.id/bahanajarbuguru" target="_blank" rel="noopener noreferrer" class="col-span-2 min-h-[44px] flex items-center justify-center px-3 rounded-lg bg-brand-800 font-semibold text-white">
+        <a href="https://lynk.id/bahanajarbuguru" target="_blank" rel="sponsored nofollow noopener" class="min-h-[44px] flex items-center justify-center px-3 rounded-lg bg-brand-800 font-semibold text-white">
           Toko Lynk.id
         </a>
       </div>
@@ -310,15 +277,12 @@
           Penyusun Perangkat Ajar PAI SD
         </h1>
         <p class="text-xs sm:text-sm text-slate-600 max-w-2xl">
-          Buat draf Buku Siswa, Modul Ajar Deep Learning per bab, atau Naskah Soal SAS format A4 siap cetak sesuai Keputusan Kepala BKPDM Nomor 020 Tahun 2026 (Kemendikdasmen).
+          Buat draf contoh Buku Siswa, Modul Ajar per bab, atau Naskah Soal SAS format A4 mengacu pada Keputusan Kepala BKPDM Nomor 020 Tahun 2026 (Kemendikdasmen).
         </p>
       </div>
       <div class="flex items-center gap-2 shrink-0">
-        <span id="server-status-pill" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-brand-50 border border-brand-200 text-brand-900 text-xs font-semibold">
-          <svg class="w-3.5 h-3.5 text-brand-700" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd" />
-          </svg>
-          <span>Server Lokal Aktif</span>
+        <span id="quota-status-pill" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-brand-50 border border-brand-200 text-brand-900 text-xs font-semibold">
+          <span>Sisa percobaan hari ini: <strong id="quota-remaining-text">2</strong> dari <strong id="quota-limit-text">2</strong></span>
         </span>
       </div>
     </section>
@@ -556,144 +520,39 @@
           </div>
         </div>
 
-        <!-- Reference File Upload (Warm Accent Box) -->
-        <div class="bg-warm-50 border border-warm-200 rounded-xl p-4 space-y-2.5">
+        <!-- Reference File Upload (Locked for Free Tier) -->
+        <div class="bg-warm-50 border border-warm-200 rounded-xl p-4 space-y-2">
           <div class="flex items-center justify-between gap-2">
             <span class="text-xs font-bold text-warm-800">
-              Referensi Dokumen Guru (Opsional)
+              Unggah Dokumen Referensi (.pdf, .docx, .txt)
             </span>
-            <span id="doc-badge" class="hidden text-[11px] font-bold bg-brand-100 text-brand-900 border border-brand-200 px-2 py-0.5 rounded-md">
-              Aktif digunakan
+            <span class="text-[11px] font-bold bg-amber-100 text-amber-900 border border-amber-300 px-2 py-0.5 rounded-md">
+              Versi Lengkap
             </span>
           </div>
           <p class="text-xs text-slate-700 leading-relaxed">
-            Unggah file silabus, modul lama, atau daftar materi (.pdf, .docx, .txt) bila ingin AI mengikuti struktur bab Anda sendiri.
+            Fitur ini tersedia di versi lengkap. Pada mode percobaan gratis, generator menyusun draf berdasarkan topik dan acuan Kurikulum Merdeka.
           </p>
-          <div class="flex flex-wrap items-center gap-2.5">
-            <input type="file" id="docFileInput" accept=".pdf,.docx,.doc,.txt,.md" class="sr-only" onchange="handleFileUpload(event)">
-            <label
-              for="docFileInput"
-              class="inline-flex items-center gap-1.5 min-h-[40px] px-3.5 py-2 rounded-lg bg-amber-700 hover:bg-amber-800 text-white text-xs font-semibold transition-colors"
-            >
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M12 4v12m0-12L8 8m4-4l4 4" />
-              </svg>
-              <span>Pilih File Dokumen</span>
-            </label>
-            <span id="file-chosen-name" class="text-xs text-slate-700 font-medium truncate max-w-[180px]">
-              Belum ada file dipilih
-            </span>
-            <button
-              type="button"
-              id="btn-clear-file"
-              onclick="clearUploadedFile()"
-              class="hidden text-xs font-semibold text-rose-700 hover:text-rose-900 underline px-1 py-1"
-            >
-              Hapus
-            </button>
-          </div>
-          <div id="upload-status" role="status" aria-live="polite" class="hidden text-xs font-semibold"></div>
         </div>
 
-        <!-- AI Provider & Credentials Section -->
-        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-3.5">
+        <!-- Turnstile & AI Draft Notice -->
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-3">
           <div class="flex items-center justify-between gap-2">
             <span class="text-xs font-bold uppercase tracking-wider text-slate-700">
-              Mesin AI Pemroses
+              Verifikasi Keamanan
             </span>
-            <span id="provider-summary-badge" class="text-[11px] font-semibold text-slate-600">
-              Google Gemini
+            <span class="text-[11px] font-semibold text-slate-600">
+              Gratis 2x / hari
             </span>
           </div>
-
-          <div class="grid grid-cols-2 gap-2" role="radiogroup" aria-label="Pilih penyedia AI">
-            <button
-              type="button"
-              id="btn-provider-gemini"
-              role="radio"
-              aria-checked="true"
-              onclick="setProvider('gemini')"
-              class="min-h-[42px] px-3 py-2 text-xs font-bold rounded-lg border transition-colors bg-brand-800 text-white border-brand-800"
-            >
-              Google Gemini
-            </button>
-            <button
-              type="button"
-              id="btn-provider-hermes"
-              role="radio"
-              aria-checked="false"
-              onclick="setProvider('hermes')"
-              class="min-h-[42px] px-3 py-2 text-xs font-bold rounded-lg border transition-colors bg-white text-slate-800 border-slate-300 hover:bg-slate-100"
-            >
-              Ollama / Lokal
-            </button>
+          <div id="turnstile-container" class="min-h-[65px] flex items-center">
+            <p id="turnstile-fallback-note" class="text-xs text-slate-600">
+              Memuat verifikasi Cloudflare Turnstile...
+            </p>
           </div>
-
-          <!-- Gemini Config -->
-          <div id="gemini-config" class="space-y-3">
-            <div>
-              <label for="gemini-model" class="block text-xs font-semibold text-slate-700 mb-1">
-                Model Gemini
-              </label>
-              <select id="gemini-model" class="ui-input w-full text-xs px-3 py-2.5 rounded-lg font-medium">
-                <option value="gemini-3.8-flash">gemini-3.8-flash (Standar, Cepat)</option>
-                <option value="gemini-3.8-pro">gemini-3.8-pro (Analisis Mendalam)</option>
-              </select>
-            </div>
-            <div>
-              <label for="gemini-key" class="block text-xs font-semibold text-slate-700 mb-1">
-                Gemini API Key
-              </label>
-              <div class="flex items-stretch gap-1.5">
-                <input
-                  type="password"
-                  id="gemini-key"
-                  placeholder="Masukkan API key (AIzaSy...)"
-                  autocomplete="off"
-                  oninput="clearKeyValidationError()"
-                  class="ui-input flex-1 text-xs px-3 py-2.5 rounded-lg font-medium min-w-0"
-                >
-                <button
-                  type="button"
-                  id="btn-toggle-key"
-                  aria-label="Tampilkan API Key"
-                  aria-pressed="false"
-                  onclick="toggleApiKeyVisibility()"
-                  class="px-3 rounded-lg border border-slate-400 bg-white hover:bg-slate-100 text-xs font-semibold text-slate-700 shrink-0"
-                >
-                  Lihat
-                </button>
-              </div>
-              <p id="gemini-key-error" role="alert" class="hidden text-xs font-semibold text-rose-700 mt-1.5"></p>
-              <p class="text-[11px] text-slate-600 mt-1">
-                Tersimpan aman di browser lokal Anda. Kunci dapat dibuat di Google AI Studio (aistudio.google.com).
-              </p>
-            </div>
-          </div>
-
-          <!-- Hermes / Local Config -->
-          <div id="hermes-config" class="hidden space-y-3">
-            <div>
-              <label for="hermes-model" class="block text-xs font-semibold text-slate-700 mb-1">
-                Model Lokal (Ollama)
-              </label>
-              <select id="hermes-model" class="ui-input w-full text-xs px-3 py-2.5 rounded-lg font-medium">
-                <option value="qwen2.5:1.5b">qwen2.5:1.5b (Ringan)</option>
-                <option value="hermes3">hermes3 (Hermes Agent)</option>
-              </select>
-            </div>
-            <div>
-              <label for="hermes-endpoint" class="block text-xs font-semibold text-slate-700 mb-1">
-                Endpoint API Lokal
-              </label>
-              <input
-                type="text"
-                id="hermes-endpoint"
-                value="http://localhost:11434/v1"
-                class="ui-input w-full text-xs px-3 py-2.5 rounded-lg font-medium"
-              >
-            </div>
-          </div>
+          <p class="text-[11px] text-slate-700 leading-relaxed border-t border-slate-200 pt-2.5">
+            <em>Hasil AI adalah draf. Guru wajib memeriksa ulang, terutama ayat, doa, dan hadis.</em>
+          </p>
         </div>
 
         <!-- Inline Form Error / Feedback Banner (R-27: replaces native alert()) -->
@@ -756,18 +615,16 @@
             </div>
           </div>
 
-          <div class="flex items-center gap-2 shrink-0">
-            <a
-              id="btn-download-docx"
-              href="#"
-              download
-              class="hidden min-h-[40px] px-3.5 py-2 text-xs font-bold rounded-lg bg-blue-700 hover:bg-blue-800 text-white shadow-sm transition-colors inline-flex items-center gap-1.5"
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <button
+              type="button"
+              id="btn-download-docx-locked"
+              onclick="showLockedWordNotice()"
+              title="Fitur ini tersedia di versi lengkap."
+              class="min-h-[40px] px-3.5 py-2 text-xs font-semibold rounded-lg border border-slate-300 bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors inline-flex items-center gap-1.5"
             >
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-              </svg>
-              <span>Unduh Word (.docx)</span>
-            </a>
+              <span>Unduh Word (Versi Lengkap)</span>
+            </button>
             <button
               type="button"
               id="btn-open-fullscreen"
@@ -813,7 +670,7 @@
             class="hidden absolute inset-0 z-20 bg-warm-50 flex flex-col items-center justify-center p-6 text-center space-y-3"
           >
             <p class="text-sm font-bold text-rose-800" id="preview-error-title">Dokumen gagal dimuat</p>
-            <p class="text-xs text-slate-700 max-w-md" id="preview-error-desc">Silakan periksa koneksi server lokal atau muat contoh dokumen di menu atas.</p>
+            <p class="text-xs text-slate-700 max-w-md" id="preview-error-desc">Silakan muat contoh dokumen di menu atas atau coba susun ulang.</p>
             <button
               type="button"
               onclick="loadPrototypeBuku()"
@@ -830,17 +687,121 @@
             src="/buku_siswa_pai_kelas1_semester1.html"
           ></iframe>
         </div>
+
+        <!-- Inline CTA after Free Generation -->
+        <div id="free-result-cta" class="hidden mt-4 rounded-xl border border-brand-200 bg-brand-50 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <p id="free-result-cta-text" class="text-xs sm:text-sm font-semibold text-brand-950">
+            Ini baru sebagian. Naskah lengkap (25 soal + kunci + kisi-kisi) tersedia di Lynk.id.
+          </p>
+          <a
+            id="free-result-cta-link"
+            href="https://lynk.id/bahanajarbuguru"
+            target="_blank"
+            rel="sponsored nofollow noopener"
+            class="shrink-0 inline-flex items-center justify-center min-h-[40px] px-4 py-2 rounded-lg bg-brand-800 hover:bg-brand-900 text-white text-xs font-bold transition-colors"
+          >
+            Lihat di Lynk.id
+          </a>
+        </div>
       </section>
 
     </div>
+
+    <!-- SEO & FAQ Section -->
+    <section aria-labelledby="generator-about-heading" class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 space-y-6 mt-6">
+      <div class="max-w-3xl space-y-3">
+        <h2 id="generator-about-heading" class="text-lg sm:text-xl font-bold text-slate-900">
+          Tentang Generator Soal SAS &amp; Modul Ajar PAI SD
+        </h2>
+        <p class="text-sm text-slate-700 leading-relaxed">
+          Halaman ini membantu guru Pendidikan Agama Islam (PAI) dan Budi Pekerti jenjang SD Kelas 1 sampai 6 untuk menyusun draf awal perangkat ajar secara cepat, mulai dari contoh Buku Siswa, ringkasan Modul Ajar per bab, hingga contoh Naskah Soal Sumatif Akhir Semester (SAS) yang mengacu pada Keputusan Kepala BKPDM Nomor 020 Tahun 2026.
+        </p>
+        <p class="text-sm text-slate-700 leading-relaxed">
+          Cukup pilih jenis dokumen, kelas, semester, dan topik materi, lalu selesaikan verifikasi keamanan dan tekan tombol susun. Setiap pengunjung dapat mencoba generator secara gratis sebanyak 2 kali per hari untuk melihat pratinjau hasil sebelum memilih paket naskah lengkap berformat Word dan PDF siap cetak di Lynk.id.
+        </p>
+      </div>
+
+      <div class="border-t border-slate-200 pt-5 space-y-4">
+        <h3 class="text-base font-bold text-slate-900">Pertanyaan Umum</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="space-y-1">
+            <h4 class="text-sm font-bold text-slate-900">Apakah generator ini gratis?</h4>
+            <p class="text-xs text-slate-700 leading-relaxed">
+              Ya, mode percobaan gratis tersedia 2 kali per hari untuk menghasilkan draf contoh (5 soal SAS, 3 bagian awal modul ajar, atau 1 bab contoh buku siswa). Naskah lengkap beserta file Word tersedia di Lynk.id.
+            </p>
+          </div>
+          <div class="space-y-1">
+            <h4 class="text-sm font-bold text-slate-900">Apakah naskah lengkap bisa diedit?</h4>
+            <p class="text-xs text-slate-700 leading-relaxed">
+              Paket naskah lengkap yang tersedia di Lynk.id menyertakan file Microsoft Word (.docx) yang dapat diedit sesuai kebutuhan sekolah serta PDF siap cetak.
+            </p>
+          </div>
+          <div class="space-y-1">
+            <h4 class="text-sm font-bold text-slate-900">Apakah hasil AI perlu diperiksa ulang?</h4>
+            <p class="text-xs text-slate-700 leading-relaxed">
+              Ya. Hasil AI adalah draf. Guru wajib memeriksa ulang seluruh isi materi, terutama ketepatan penulisan ayat Al-Qur'an, doa, dan hadis sebelum dibagikan ke siswa.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <!-- Modal Limit Tercapai -->
+  <div
+    id="limit-reached-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="limit-modal-title"
+    class="hidden fixed inset-0 z-50 bg-slate-950/60 flex items-center justify-center p-4"
+  >
+    <div class="bg-white rounded-2xl border border-slate-200 shadow-xl max-w-md w-full p-6 space-y-4">
+      <div class="space-y-1.5">
+        <h2 id="limit-modal-title" class="text-lg font-bold text-slate-900">
+          Batas percobaan hari ini sudah tercapai
+        </h2>
+        <p class="text-sm text-slate-700">
+          Anda sudah mencoba generator hari ini. Mau naskah lengkap yang siap pakai?
+        </p>
+      </div>
+      <ul class="text-xs text-slate-700 space-y-1.5 list-disc pl-5">
+        <li>Soal SAS lengkap (15 PG, 5 Isian, 5 Essay) + kunci jawaban dan kisi-kisi</li>
+        <li>Modul Ajar lengkap 8 halaman dengan LKPD dan rubrik</li>
+        <li>Format Word (bisa diedit) dan PDF siap cetak</li>
+      </ul>
+      <div class="flex flex-col sm:flex-row gap-2.5 pt-2">
+        <a
+          id="limit-modal-cta-link"
+          href="https://lynk.id/bahanajarbuguru"
+          target="_blank"
+          rel="sponsored nofollow noopener"
+          class="flex-1 min-h-[44px] inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-brand-800 hover:bg-brand-900 text-white text-xs font-bold transition-colors"
+        >
+          Lihat di Lynk.id
+        </a>
+        <button
+          type="button"
+          onclick="closeLimitModal()"
+          class="min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 text-xs font-semibold transition-colors"
+        >
+          Coba lagi besok
+        </button>
+      </div>
+    </div>
+  </div>
 
   <script>
     let currentMode = 'ebook';
-    let currentProvider = 'gemini';
     let currentSavedUrl = '/buku_siswa_pai_kelas1_semester1.html';
-    let extractedReferenceText = '';
     let activeMobilePane = 'form';
+    let turnstileToken = '';
+    let turnstileWidgetId = null;
+
+    const CTA_COPY_BY_TYPE = {
+      sas: 'Ini baru sebagian. Naskah lengkap (25 soal + kunci + kisi-kisi) tersedia di Lynk.id.',
+      modul: 'Ini baru sebagian. Modul Ajar lengkap (8 halaman + LKPD + rubrik) tersedia di Lynk.id.',
+      buku: 'Ini baru sebagian. Buku Siswa 1 semester penuh tersedia di Lynk.id.'
+    };
 
     const defaultChaptersPerGrade = {
       1: {
@@ -942,15 +903,15 @@
     };
 
     window.addEventListener('DOMContentLoaded', () => {
-      const savedKey = localStorage.getItem('gemini_api_key');
-      if (savedKey) document.getElementById('gemini-key').value = savedKey;
       document.getElementById('btn-open-fullscreen').disabled = false;
       document.getElementById('btn-print').disabled = false;
+      initGeneratorConfig();
 
-      // Close menus on Escape key (R-32 / R-26)
+      // Close menus & modal on Escape key (R-32 / R-26)
       document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
           closeStudioMenu();
+          closeLimitModal();
           const drawer = document.getElementById('mobile-nav-drawer');
           if (!drawer.classList.contains('hidden')) toggleMobileMenu(false);
         }
@@ -964,6 +925,69 @@
         }
       });
     });
+
+    async function initGeneratorConfig() {
+      try {
+        const res = await fetch('/api/generate');
+        if (!res.ok) return;
+        const cfg = await res.json();
+        if (cfg.freeDailyLimit) {
+          document.getElementById('quota-limit-text').innerText = String(cfg.freeDailyLimit);
+          document.getElementById('quota-remaining-text').innerText = String(cfg.freeDailyLimit);
+        }
+        renderTurnstileWidget(cfg.turnstileSiteKey);
+      } catch (e) {
+        renderTurnstileWidget('');
+      }
+    }
+
+    function renderTurnstileWidget(siteKey) {
+      const container = document.getElementById('turnstile-container');
+      const fallback = document.getElementById('turnstile-fallback-note');
+      if (!siteKey) {
+        if (fallback) {
+          fallback.innerText = 'Verifikasi Turnstile belum dikonfigurasi (TURNSTILE_SITE_KEY).';
+        }
+        return;
+      }
+
+      const tryRender = () => {
+        if (window.turnstile && container) {
+          container.innerHTML = '';
+          turnstileWidgetId = window.turnstile.render(container, {
+            sitekey: siteKey,
+            callback: (token) => {
+              turnstileToken = token;
+            },
+            'expired-callback': () => {
+              turnstileToken = '';
+            },
+            'error-callback': () => {
+              turnstileToken = '';
+            }
+          });
+          return true;
+        }
+        return false;
+      };
+
+      if (!tryRender()) {
+        let attempts = 0;
+        const timer = setInterval(() => {
+          attempts += 1;
+          if (tryRender() || attempts > 20) clearInterval(timer);
+        }, 250);
+      }
+    }
+
+    function resetTurnstile() {
+      turnstileToken = '';
+      if (window.turnstile && turnstileWidgetId !== null) {
+        try {
+          window.turnstile.reset(turnstileWidgetId);
+        } catch (e) {}
+      }
+    }
 
     function toggleStudioMenu() {
       const popover = document.getElementById('studio-menu-popover');
@@ -1051,18 +1075,18 @@
         activate(tabModul);
         modulOptions.classList.remove('hidden');
         formHeading.innerText = 'Parameter Modul Ajar Deep Learning';
-        btnLabel.innerText = 'Susun Modul Ajar Deep Learning (8 Halaman)';
+        btnLabel.innerText = 'Susun Contoh Modul Ajar (Bagian 1–3)';
         onGradeOrSemesterChange();
       } else if (mode === 'soal_sas') {
         activate(tabSas);
         modulOptions.classList.add('hidden');
         formHeading.innerText = 'Parameter Naskah Soal SAS';
-        btnLabel.innerText = 'Susun Soal SAS (15 PG, 5 Isian, 5 Essay)';
+        btnLabel.innerText = 'Susun Contoh Soal SAS (5 Soal)';
       } else {
         activate(tabEbook);
         modulOptions.classList.add('hidden');
-        formHeading.innerText = 'Parameter Buku Siswa (1 Semester)';
-        btnLabel.innerText = 'Susun Buku Siswa (1 Semester)';
+        formHeading.innerText = 'Parameter Buku Siswa';
+        btnLabel.innerText = 'Susun Contoh Buku Siswa (1 Bab)';
       }
     }
 
@@ -1088,44 +1112,13 @@
         : `Bab ${chapterNum}: Materi Terkait Kurikulum`;
     }
 
-    let currentHtmlContent = '';
-
-    function downloadActiveDocumentAsDoc(filename) {
-      let content = currentHtmlContent;
-      if (!content) {
-        try {
-          const frame = document.getElementById('preview-frame');
-          if (frame && frame.contentDocument && frame.contentDocument.documentElement) {
-            content = frame.contentDocument.documentElement.outerHTML;
-          }
-        } catch (e) {}
-      }
-      if (!content) {
-        alert('Dokumen belum selesai dimuat untuk diunduh.');
-        return;
-      }
-      const cleanTitle = (filename || 'Dokumen_Bahan_Ajar').replace(/[^a-zA-Z0-9_-]/g, '_');
-      const header = "<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'><head><meta charset='utf-8'><title>" + cleanTitle + "</title></head><body>";
-      const footer = "</body></html>";
-      const blob = new Blob(['\ufeff' + header + content + footer], { type: 'application/msword' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = cleanTitle + '.doc';
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
-    }
-
-    function loadPreviewUrl(url, heading, statusLabel, statusTone, docxUrl, rawHtml) {
+    function loadPreviewUrl(url, heading, statusLabel, statusTone) {
       currentSavedUrl = url;
-      if (rawHtml) currentHtmlContent = rawHtml;
       document.getElementById('preview-error-state').classList.add('hidden');
       const frame = document.getElementById('preview-frame');
       frame.src = url;
       document.getElementById('preview-heading').innerText = heading;
-      document.getElementById('preview-file-path').innerText = url.startsWith('blob:') ? 'Dokumen Siap (Browser Memory)' : url;
+      document.getElementById('preview-file-path').innerText = url.startsWith('blob:') ? 'Draf Pratinjau Gratis' : url;
 
       const statusEl = document.getElementById('preview-status');
       statusEl.innerText = statusLabel;
@@ -1135,25 +1128,31 @@
         statusEl.className = 'inline-flex items-center gap-1.5 text-xs bg-slate-100 text-slate-800 border border-slate-300 px-2.5 py-0.5 rounded-md font-semibold';
       }
 
-      const btnDocx = document.getElementById('btn-download-docx');
-      if (btnDocx) {
-        const targetDocx = docxUrl || (url && url.endsWith('.html') && url.startsWith('/exports/') ? url.replace(/\.html$/, '.docx') : null);
-        btnDocx.classList.remove('hidden');
-        if (targetDocx) {
-          btnDocx.href = targetDocx;
-          btnDocx.onclick = null;
-          btnDocx.removeAttribute('target');
-        } else {
-          btnDocx.removeAttribute('href');
-          btnDocx.onclick = function(e) {
-            e.preventDefault();
-            downloadActiveDocumentAsDoc(heading);
-          };
-        }
-      }
-
       document.getElementById('btn-open-fullscreen').disabled = false;
       document.getElementById('btn-print').disabled = false;
+    }
+
+    function showLockedWordNotice() {
+      showFormFeedback('Fitur Unduh Word (.docx) tersedia di versi lengkap pada Lynk.id.', 'info');
+    }
+
+    function openLimitModal(ctaUrl) {
+      const modal = document.getElementById('limit-reached-modal');
+      const link = document.getElementById('limit-modal-cta-link');
+      if (link && ctaUrl) link.href = ctaUrl;
+      if (modal) modal.classList.remove('hidden');
+    }
+
+    function closeLimitModal() {
+      const modal = document.getElementById('limit-reached-modal');
+      if (modal) modal.classList.add('hidden');
+    }
+
+    function updateQuotaDisplay(remaining, limit) {
+      const remEl = document.getElementById('quota-remaining-text');
+      const limEl = document.getElementById('quota-limit-text');
+      if (remEl && typeof remaining === 'number') remEl.innerText = String(remaining);
+      if (limEl && typeof limit === 'number') limEl.innerText = String(limit);
     }
 
     function loadPrototypeBuku() {
@@ -1183,48 +1182,6 @@
       );
     }
 
-    function setProvider(provider) {
-      currentProvider = provider;
-      const btnGemini = document.getElementById('btn-provider-gemini');
-      const btnHermes = document.getElementById('btn-provider-hermes');
-      const geminiConfig = document.getElementById('gemini-config');
-      const hermesConfig = document.getElementById('hermes-config');
-      const summary = document.getElementById('provider-summary-badge');
-
-      const activeBtn = 'min-h-[42px] px-3 py-2 text-xs font-bold rounded-lg border transition-colors bg-brand-800 text-white border-brand-800';
-      const inactiveBtn = 'min-h-[42px] px-3 py-2 text-xs font-bold rounded-lg border transition-colors bg-white text-slate-800 border-slate-300 hover:bg-slate-100';
-
-      if (provider === 'gemini') {
-        btnGemini.className = activeBtn;
-        btnGemini.setAttribute('aria-checked', 'true');
-        btnHermes.className = inactiveBtn;
-        btnHermes.setAttribute('aria-checked', 'false');
-        geminiConfig.classList.remove('hidden');
-        hermesConfig.classList.add('hidden');
-        summary.innerText = 'Google Gemini';
-      } else {
-        btnHermes.className = activeBtn;
-        btnHermes.setAttribute('aria-checked', 'true');
-        btnGemini.className = inactiveBtn;
-        btnGemini.setAttribute('aria-checked', 'false');
-        hermesConfig.classList.remove('hidden');
-        geminiConfig.classList.add('hidden');
-        summary.innerText = 'Ollama / Lokal';
-      }
-      clearKeyValidationError();
-      hideFormFeedback();
-    }
-
-    function toggleApiKeyVisibility() {
-      const input = document.getElementById('gemini-key');
-      const btn = document.getElementById('btn-toggle-key');
-      const isPassword = input.type === 'password';
-      input.type = isPassword ? 'text' : 'password';
-      btn.innerText = isPassword ? 'Sembunyikan' : 'Lihat';
-      btn.setAttribute('aria-label', isPassword ? 'Sembunyikan API Key' : 'Tampilkan API Key');
-      btn.setAttribute('aria-pressed', String(isPassword));
-    }
-
     function showFormFeedback(message, tone) {
       const banner = document.getElementById('form-feedback-banner');
       const text = document.getElementById('form-feedback-text');
@@ -1241,75 +1198,20 @@
       document.getElementById('form-feedback-banner').classList.add('hidden');
     }
 
-    function clearKeyValidationError() {
-      const errEl = document.getElementById('gemini-key-error');
-      const input = document.getElementById('gemini-key');
-      errEl.classList.add('hidden');
-      errEl.innerText = '';
-      input.removeAttribute('aria-invalid');
-    }
-
-    async function handleFileUpload(event) {
-      const file = event.target.files[0];
-      if (!file) return;
-
-      document.getElementById('file-chosen-name').innerText = file.name;
-      const statusDiv = document.getElementById('upload-status');
-      statusDiv.classList.remove('hidden');
-      statusDiv.className = 'text-xs font-semibold text-slate-700';
-      statusDiv.innerText = 'Sedang membaca dan mengekstrak teks dokumen...';
-
-      const formData = new FormData();
-      formData.append('docFile', file);
-
-      try {
-        const res = await fetch('/api/upload-doc', {
-          method: 'POST',
-          body: formData
-        });
-        const data = await res.json();
-        if (!res.ok) throw new Error(data.error || 'Gagal mengekstrak isi dokumen');
-
-        extractedReferenceText = data.extractedText;
-        statusDiv.innerText = `Berhasil diekstrak (${Math.max(1, Math.round(data.fileSize / 1024))} KB). Isi dokumen akan dijadikan acuan materi.`;
-        statusDiv.className = 'text-xs font-semibold text-brand-900';
-        document.getElementById('doc-badge').classList.remove('hidden');
-        document.getElementById('btn-clear-file').classList.remove('hidden');
-      } catch (err) {
-        statusDiv.innerText = `Gagal membaca file: ${err.message}`;
-        statusDiv.className = 'text-xs font-semibold text-rose-800';
-      }
-    }
-
-    function clearUploadedFile() {
-      extractedReferenceText = '';
-      document.getElementById('docFileInput').value = '';
-      document.getElementById('file-chosen-name').innerText = 'Belum ada file dipilih';
-      document.getElementById('upload-status').classList.add('hidden');
-      document.getElementById('doc-badge').classList.add('hidden');
-      document.getElementById('btn-clear-file').classList.add('hidden');
-    }
-
     async function generateDocument() {
       hideFormFeedback();
-      clearKeyValidationError();
 
       const subject = document.getElementById('subject').value.trim();
-      const grade = document.getElementById('grade').value;
-      const semester = document.getElementById('semester').value;
-      const curriculum = document.getElementById('curriculum').value.trim();
+      const grade = Number(document.getElementById('grade').value);
+      const semester = Number(document.getElementById('semester').value);
       const customNotes = document.getElementById('customNotes').value.trim();
-
-      const apiKeyInput = document.getElementById('gemini-key');
-      const apiKey = apiKeyInput.value.trim();
-      const geminiModel = document.getElementById('gemini-model').value;
-      const hermesEndpoint = document.getElementById('hermes-endpoint').value.trim();
-      const hermesModel = document.getElementById('hermes-model').value.trim();
-
-      const chapterNumber = document.getElementById('modul-chapter-num').value;
+      const chapterNumber = Number(document.getElementById('modul-chapter-num').value) || 1;
       const chapterTitle = document.getElementById('modul-chapter-title').value.trim();
-      const meetings = document.getElementById('modul-meetings').value;
-      const modelStyle = document.getElementById('modul-model').value;
+
+      const type = currentMode === 'modul_ajar' ? 'modul' : currentMode === 'soal_sas' ? 'sas' : 'buku';
+      const topic = currentMode === 'modul_ajar'
+        ? (chapterTitle || customNotes || subject)
+        : (customNotes || subject);
 
       if (!subject) {
         showFormFeedback('Mata pelajaran atau judul dokumen tidak boleh kosong.', 'error');
@@ -1317,17 +1219,9 @@
         return;
       }
 
-      if (currentProvider === 'gemini') {
-        if (!apiKey) {
-          const errEl = document.getElementById('gemini-key-error');
-          errEl.innerText = 'Masukkan Gemini API Key Anda terlebih dahulu sebelum menyusun dokumen.';
-          errEl.classList.remove('hidden');
-          apiKeyInput.setAttribute('aria-invalid', 'true');
-          apiKeyInput.focus();
-          showFormFeedback('Gemini API Key belum diisi. Isi pada bagian Mesin AI Pemroses atau beralih ke Ollama lokal.', 'error');
-          return;
-        }
-        localStorage.setItem('gemini_api_key', apiKey);
+      if (!turnstileToken && window.turnstile) {
+        showFormFeedback('Silakan selesaikan verifikasi keamanan Cloudflare Turnstile terlebih dahulu.', 'error');
+        return;
       }
 
       const btnGen = document.getElementById('btn-generate');
@@ -1336,99 +1230,85 @@
       const previewStatus = document.getElementById('preview-status');
       const previewOverlay = document.getElementById('preview-loading-overlay');
       const previewErr = document.getElementById('preview-error-state');
+      const freeCta = document.getElementById('free-result-cta');
 
       btnGen.disabled = true;
       loading.classList.remove('hidden');
       previewErr.classList.add('hidden');
+      if (freeCta) freeCta.classList.add('hidden');
       previewOverlay.classList.remove('hidden');
 
-      if (currentMode === 'modul_ajar') {
-        loadingText.innerText = `Menyusun Modul Ajar Bab ${chapterNumber} (8 halaman A4)...`;
+      if (type === 'modul') {
+        loadingText.innerText = `Menyusun contoh Modul Ajar Bab ${chapterNumber} (Bagian 1–3)...`;
         previewStatus.innerText = 'Memproses Modul Ajar...';
-      } else if (currentMode === 'soal_sas') {
-        loadingText.innerText = 'Menyusun Naskah Soal SAS (15 PG, 5 Isian, 5 Essay) dan kunci jawaban...';
+      } else if (type === 'sas') {
+        loadingText.innerText = 'Menyusun 5 contoh Soal SAS dan kunci jawaban...';
         previewStatus.innerText = 'Memproses Soal SAS...';
       } else {
-        loadingText.innerText = 'Menyusun Buku Siswa 1 semester dan merender layout A4...';
+        loadingText.innerText = 'Menyusun 1 bab contoh Buku Siswa...';
         previewStatus.innerText = 'Memproses Buku Siswa...';
       }
       previewStatus.className = 'inline-flex items-center gap-1.5 text-xs bg-amber-100 text-amber-900 border border-amber-300 px-2.5 py-0.5 rounded-md font-semibold';
 
-      const requestPayload = {
-        mode: currentMode,
-        subject,
-        grade,
-        semester,
-        curriculum,
-        customNotes,
-        chapterNumber,
-        chapterTitle,
-        meetings,
-        modelStyle,
-        referenceText: extractedReferenceText,
-        provider: currentProvider,
-        apiKey,
-        model: currentProvider === 'gemini' ? geminiModel : hermesModel,
-        endpoint: hermesEndpoint
-      };
-
       try {
-        let docHtml = null;
-        let savedFileUrl = null;
-        let docxFileUrl = null;
+        const response = await fetch('/api/generate', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            type,
+            grade,
+            semester,
+            chapter: chapterNumber,
+            topic,
+            turnstileToken
+          })
+        });
 
-        try {
-          const response = await fetch('/api/generate', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(requestPayload)
-          });
+        const data = await response.json().catch(() => ({}));
+        resetTurnstile();
 
-          if (response.ok) {
-            const data = await response.json();
-            docHtml = data.htmlOutput;
-            savedFileUrl = data.savedFile;
-            docxFileUrl = data.docxFile;
-          } else {
-            const errData = await response.json().catch(() => ({}));
-            throw new Error(errData.error || `Server merespons ${response.status}: ${response.statusText}`);
-          }
-        } catch (fetchErr) {
-          console.warn('Backend /api/generate gagal atau tidak merespons, mencoba pemrosesan client-side:', fetchErr.message);
-          // Fallback to client-side generation if GeneratorEngine is available and provider is gemini
-          if (window.GeneratorEngine && currentProvider === 'gemini') {
-            if (!apiKey) throw new Error('API Key Google Gemini diperlukan.');
-            loadingText.innerText = 'Menyusun dokumen langsung di browser Anda via Gemini AI...';
-            const clientResult = await window.GeneratorEngine.generateDocument(requestPayload);
-            docHtml = clientResult.htmlOutput;
-          } else {
-            throw fetchErr;
-          }
+        if (response.status === 429 && data.error === 'LIMIT_REACHED') {
+          updateQuotaDisplay(0);
+          openLimitModal(data.cta || 'https://lynk.id/bahanajarbuguru');
+          previewStatus.innerText = 'Batas Tercapai';
+          previewStatus.className = 'inline-flex items-center gap-1.5 text-xs bg-amber-100 text-amber-900 border border-amber-300 px-2.5 py-0.5 rounded-md font-semibold';
+          return;
         }
 
-        if (!docHtml && !savedFileUrl) {
+        if (!response.ok) {
+          const errMap = {
+            CAPTCHA_FAILED: 'Verifikasi keamanan gagal atau kedaluwarsa. Silakan centang ulang Turnstile.',
+            DAILY_CAP_REACHED: 'Kuota harian global hari ini sudah penuh. Silakan coba lagi besok.',
+            AI_UNAVAILABLE: 'Layanan AI sedang sibuk. Silakan coba beberapa saat lagi.',
+            SERVER_NOT_CONFIGURED: data.message || 'Server generator belum dikonfigurasi di environment Vercel.',
+            BAD_INPUT: 'Parameter dokumen tidak valid.'
+          };
+          throw new Error(errMap[data.error] || data.message || `Server merespons ${response.status}`);
+        }
+
+        if (!data.htmlOutput) {
           throw new Error('Dokumen tidak menghasilkan luaran.');
         }
 
-        const docTitle = currentMode === 'modul_ajar'
-          ? `Hasil: Modul Ajar Kelas ${grade} Bab ${chapterNumber}`
-          : currentMode === 'soal_sas'
-            ? `Hasil: Naskah Soal SAS Kelas ${grade} Sem ${semester}`
-            : `Hasil: Buku Siswa Kelas ${grade} Sem ${semester}`;
-        const doneLabel = currentMode === 'modul_ajar'
-          ? 'Modul Ajar Siap'
-          : currentMode === 'soal_sas'
-            ? 'Naskah Soal SAS Siap'
-            : 'Buku Siswa Selesai';
+        updateQuotaDisplay(data.remaining, data.limit);
 
-        let targetUrl = savedFileUrl;
-        if (!targetUrl && docHtml) {
-          const blob = new Blob([docHtml], { type: 'text/html;charset=utf-8' });
-          targetUrl = URL.createObjectURL(blob);
+        const docTitle = type === 'modul'
+          ? `Draf Pratinjau: Modul Ajar Kelas ${grade} Bab ${chapterNumber}`
+          : type === 'sas'
+            ? `Draf Pratinjau: Contoh Soal SAS Kelas ${grade} Sem ${semester}`
+            : `Draf Pratinjau: Contoh Buku Siswa Kelas ${grade} Sem ${semester}`;
+
+        const blob = new Blob([data.htmlOutput], { type: 'text/html;charset=utf-8' });
+        const targetUrl = URL.createObjectURL(blob);
+
+        loadPreviewUrl(targetUrl, docTitle, 'Draf Pratinjau Gratis', 'success');
+        showFormFeedback('Draf contoh berhasil disusun. Silakan periksa kembali sebelum digunakan.', 'success');
+
+        if (freeCta) {
+          document.getElementById('free-result-cta-text').innerText = CTA_COPY_BY_TYPE[type] || CTA_COPY_BY_TYPE.sas;
+          document.getElementById('free-result-cta-link').href = data.cta || 'https://lynk.id/bahanajarbuguru';
+          freeCta.classList.remove('hidden');
         }
-
-        loadPreviewUrl(targetUrl, docTitle, doneLabel, 'success', docxFileUrl, docHtml);
-        showFormFeedback('Dokumen berhasil disusun dan ditampilkan pada panel pratinjau.', 'success');
 
         if (window.innerWidth < 1024) {
           switchMobilePane('preview');
@@ -1439,7 +1319,7 @@
         previewStatus.innerText = 'Gagal';
         previewStatus.className = 'inline-flex items-center gap-1.5 text-xs bg-rose-50 text-rose-900 border border-rose-300 px-2.5 py-0.5 rounded-md font-semibold';
         document.getElementById('preview-error-title').innerText = 'Penyusunan dokumen gagal';
-        document.getElementById('preview-error-desc').innerText = `${msg}. Pastikan API Key valid atau server Ollama lokal sedang berjalan.`;
+        document.getElementById('preview-error-desc').innerText = msg;
         previewErr.classList.remove('hidden');
       } finally {
         btnGen.disabled = false;
